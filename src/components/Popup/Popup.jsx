@@ -7,7 +7,7 @@ const Popup = ({ orderPopup, setOrderPopup }) => {
 
   const fetchCart = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/cart");
+      const res = await axios.get("https://server-mk5u.onrender.com/api/cart");
       setCartItems(res.data.cart);
     } catch (err) {
       console.error(err);
@@ -22,7 +22,7 @@ const Popup = ({ orderPopup, setOrderPopup }) => {
 
   const handleRemove = async (productId) => {
     try {
-      await axios.delete(`http://localhost:5000/api/cart/remove/${productId}`);
+      await axios.delete(`https://server-mk5u.onrender.com/api/cart/remove/${productId}`);
       fetchCart();
     } catch (err) {
       console.error(err);
@@ -31,7 +31,7 @@ const Popup = ({ orderPopup, setOrderPopup }) => {
 
   const handleClearCart = async () => {
     try {
-      await axios.delete("http://localhost:5000/api/cart/clear");
+      await axios.delete("https://server-mk5u.onrender.com/api/cart/clear");
       fetchCart();
     } catch (err) {
       console.error(err);

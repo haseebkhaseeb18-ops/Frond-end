@@ -11,7 +11,7 @@ const navigate = useNavigate();
   // Fetch products
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/products")
+      .get("https://server-mk5u.onrender.com/api/products")
       .then((res) => {
         const data = Array.isArray(res.data) ? res.data : res.data.products;
         setProducts(data || []);
@@ -26,7 +26,7 @@ const navigate = useNavigate();
   // ✅ Add product to cart and store in localStorage
   const handleAddToCart = async (product) => {
     try {
-      const res = await axios.post("http://localhost:5000/api/cart/add", {
+      const res = await axios.post("https://server-mk5u.onrender.com/api/cart/add", {
         productId: product._id,
         quantity: 1,
       });

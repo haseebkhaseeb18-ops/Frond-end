@@ -18,7 +18,7 @@ const ProfilePage = () => {
       try {
         // ✅ Make sure the URL matches the backend exactly: /user/:email
         const res = await axios.get(
-          `http://localhost:5000/api/orders/user/${encodeURIComponent(
+          `https://server-mk5u.onrender.com/api/orders/user/${encodeURIComponent(
             user.email
           )}`
         );

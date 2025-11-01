@@ -8,7 +8,7 @@ const Hero = ({ handleOrderPopup }) => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/products")
+      .get("https://server-mk5u.onrender.com/api/products")
       .then((res) => {
         const data = Array.isArray(res.data) ? res.data : res.data.products;
 
